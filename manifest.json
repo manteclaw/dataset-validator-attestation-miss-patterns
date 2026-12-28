@@ -1,0 +1,66 @@
+{
+  "manifest_version": "1.0",
+  "slug": "validator-attestation-miss-patterns",
+  "title": "Synthetic Validator Attestation Miss Patterns Dataset",
+  "dataset_version": "1.0.0",
+  "generated_date": "2026-12-28",
+  "supersedes": null,
+  "data_kind": "simulated",
+  "synthetic": true,
+  "generator": {
+    "script": "../generate.py",
+    "seed": 202612282,
+    "formulas": "README.md (Generator section)",
+    "reproducible": true
+  },
+  "rows": {
+    "full": 1800,
+    "sample": 25
+  },
+  "schema": [
+    "id",
+    "validator_tier",
+    "client_type",
+    "epochs_observed",
+    "missed_attestations",
+    "miss_rate_pct",
+    "avg_inclusion_delay_slots",
+    "balance_eth",
+    "estimated_reward_loss_eth",
+    "reliability_label",
+    "synthetic"
+  ],
+  "exclusions": [
+    "no real validators, clients, or network data",
+    "no real wallets, users, or personal data",
+    "no observed market data \u2014 all values modeled"
+  ],
+  "files": [
+    {
+      "path": "validator-attestation-miss-patterns.csv",
+      "sha256": "e27130e8ebe18a37ae34110f4ec1a740d5815d27d445cb03cca71bf22cad0b28",
+      "bytes": 128656
+    },
+    {
+      "path": "validator-attestation-miss-patterns.json",
+      "sha256": "e198c89c9d5deef38b0463fd069ba44ffdb5a3de5d32c1556220f64527e043f1",
+      "bytes": 576686
+    },
+    {
+      "path": "sample/validator-attestation-miss-patterns-sample.csv",
+      "sha256": "65f59d5fc3d36bb9597389ff79446759dded698b4d1ca8e1a5a657273ebfc59b",
+      "bytes": 1972
+    },
+    {
+      "path": "sample/validator-attestation-miss-patterns-sample.json",
+      "sha256": "6c97018fa343255427c5e6d7cd5a6d650a43bb3af99d7078cf5b888fa6e33f6f",
+      "bytes": 8027
+    },
+    {
+      "path": "README.md",
+      "sha256": "3f302eedb99f4adf1efc08952dda1bc065a7c06248c5fdbd2ff3d0ecc22fb4a2",
+      "bytes": 2361
+    }
+  ],
+  "honesty": "Simulated/modeled data from the seeded generator above; not observations of any real market, wallet, or user."
+}
